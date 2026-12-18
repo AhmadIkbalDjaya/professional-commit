@@ -1,6 +1,8 @@
 ---
 name: professional-commit
 description: Audit Git changes, derive repository commit conventions, prepare atomic professional English commits with complete Conventional Commit messages, and commit only after explicit approval. Use for creating, reviewing, staging, or improving Git commits.
+metadata:
+  author: AhmadIkbalDjaya
 ---
 
 # Professional Commit
